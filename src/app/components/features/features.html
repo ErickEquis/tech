@@ -1,0 +1,20 @@
+<section class="features" id="features">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Características que nos distinguen</h2>
+      <p>Descubre por qué miles de clientes confían en nosotros para impulsar su crecimiento</p>
+    </div>
+
+    <div class="features-grid">
+      @for (feature of features; track feature.id) {
+        <div class="feature-card">
+          <div class="feature-icon" [style.background-color]="feature.color">
+            <span [innerHTML]="feature.icon"></span>
+          </div>
+          <h3>{{ feature.title }}</h3>
+          <p>{{ feature.description }}</p>
+        </div>
+      }
+    </div>
+  </div>
+</section>

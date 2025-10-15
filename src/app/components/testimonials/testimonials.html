@@ -1,0 +1,36 @@
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Lo que dicen nuestros clientes</h2>
+      <p>Miles de empresas confían en nosotros para impulsar su crecimiento</p>
+    </div>
+
+    <div class="testimonials-grid">
+      @for (testimonial of testimonials; track testimonial.id) {
+        <div class="testimonial-card">
+          <div class="quote-icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+              <path d="M9 6C9 4.34315 7.65685 3 6 3C4.34315 3 3 4.34315 3 6V10C3 11.6569 4.34315 13 6 13H7C8.10457 13 9 13.8954 9 15V16C9 17.6569 7.65685 19 6 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M21 6C21 4.34315 19.6569 3 18 3C16.3431 3 15 4.34315 15 6V10C15 11.6569 16.3431 13 18 13H19C20.1046 13 21 13.8954 21 15V16C21 17.6569 19.6569 19 18 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <p class="testimonial-text">{{ testimonial.text }}</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" [style.background-color]="testimonial.avatarColor">
+              {{ testimonial.initials }}
+            </div>
+            <div class="author-info">
+              <h4>{{ testimonial.name }}</h4>
+              <p>{{ testimonial.position }} en {{ testimonial.company }}</p>
+            </div>
+          </div>
+          <div class="rating">
+            @for (star of [1,2,3,4,5]; track star) {
+              <span class="star">⭐</span>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>

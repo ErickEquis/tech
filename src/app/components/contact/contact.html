@@ -1,0 +1,95 @@
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-content">
+      <div class="contact-info">
+        <h2>Comencemos a trabajar juntos</h2>
+        <p class="subtitle">
+          ¿Tienes un proyecto en mente? Estamos aquí para ayudarte a hacerlo realidad.
+          Contáctanos y descubre cómo podemos impulsar tu negocio.
+        </p>
+
+        <div class="info-items">
+          <div class="info-item">
+            <div class="icon">📧</div>
+            <div class="details">
+              <h4>Email</h4>
+              <p>contacto&#64;ejemplo.com</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="icon">📱</div>
+            <div class="details">
+              <h4>Teléfono</h4>
+              <p>+1 (555) 123-4567</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="icon">📍</div>
+            <div class="details">
+              <h4>Ubicación</h4>
+              <p>Ciudad de México, México</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <form (ngSubmit)="onSubmit()">
+          <div class="form-group">
+            <label for="name">Nombre completo</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              [(ngModel)]="formData.name"
+              placeholder="Tu nombre"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              [(ngModel)]="formData.email"
+              placeholder="tu@email.com"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Asunto</label>
+            <input
+              type="text"
+              id="subject"
+              name="subject"
+              [(ngModel)]="formData.subject"
+              placeholder="¿En qué podemos ayudarte?"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Mensaje</label>
+            <textarea
+              id="message"
+              name="message"
+              [(ngModel)]="formData.message"
+              placeholder="Cuéntanos sobre tu proyecto..."
+              rows="5"
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-large submit-btn">
+            Enviar mensaje
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
